@@ -1,0 +1,102 @@
+.tiger{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+
+}
+.ajay{
+    font-size: large;
+   
+}
+.lion{
+    background: black;
+    color:white;
+    margin-right:4px;
+    padding: 4px;
+}
+.dinnu span{
+    padding:4px;
+    font-size: medium;
+
+}
+
+.container{
+   
+    height:auto;
+    width:auto;
+    display:grid;
+    position:relative;
+}
+img{
+    width:100%;
+    height:100%;
+}
+.child{
+    position:absolute;
+    top:350px;
+    bottom:350px;
+    left: 300px;
+    right:300px;
+    
+   
+
+}
+.child1{
+    font-size: 40px;
+    color:white;
+
+
+}
+.black{
+    background:black;
+    color:white;
+    padding: 8px;
+}
+
+.container2{
+  
+    height:auto;
+    width:auto;
+     display:grid;
+     grid-template-rows: repeat(auto-fit,minmax(200px,1fr));
+     row-gap: 40px;
+    
+   }
+.childd{
+    height:auto;
+    width:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(100px,1fr));
+    gap:16px;
+    
+}
+
+.child4{
+    overflow: hidden;
+    position:relative;
+    font-size: medium;
+
+}
+.vinay{
+    background:black;
+    color:white;
+    position:absolute;
+    top:0px;
+    font-size: medium;
+    padding:8px;
+}
+.child5{
+    overflow: hidden;
+    position:relative;
+    font-size: medium;
+
+}
+.vinay2{
+    background:black;
+    color:white;
+    position:absolute;
+    top:0px;
+    font-size: medium;
+    padding:8px;
+}
